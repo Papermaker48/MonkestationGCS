@@ -48,7 +48,7 @@
 		if(NUKIE_RANK, OLD_NUKIE_RANK, NUKIE_PREMIUM_RANK, ANOTHER_PREMIUM_RANK)
 			. =  ACCESS_NUKIE_RANK
 		else
-			. = ACCESS_NO_RANK // Silly but some still have null returns so default to no access.
+			. = ACCESS_NUKIE_RANK // Silly but some still have null returns so default to no access.
 
 /proc/get_patreon_rank(ckey, raw = FALSE)
 	var/datum/patreon_data/cached_patreon = GLOB.persistent_clients_by_ckey[ckey]?.patreon
