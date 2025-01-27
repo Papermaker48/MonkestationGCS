@@ -256,3 +256,5 @@ rust_g64.dll
 
 #ableton sound analysis files
 *.asd
+
+config/away_missions/*
