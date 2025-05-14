@@ -14,40 +14,36 @@ Format:
 	feedbackurl (link in-game shown to players to leave feedback for the map)
 endmap
 
-map heliostation
-	minplayers 25
-	votable
-endmap
-
 map metastation
 	#default
-	minplayers 5
+	#minplayers 5
 	votable
 endmap
 
 map deltastation
-	minplayers 50
+	#minplayers 50
 	votable
 endmap
 
 map kilostation
-	minplayers 5
+	default
+	#minplayers 5
 	votable
 endmap
 
 map icebox
-	minplayers 25
+	#minplayers 25
 	votable
 endmap
 
 map theseus
-	minplayers 5
+	#minplayers 5
 	votable
 	#feedbacklink https://www.youtube.com/watch?v=XG8b7WhANNA
 endmap
 
 map tramstation
-	minplayers 35
+	#minplayers 35
 	votable
 endmap
 
@@ -58,25 +54,32 @@ map multiz_debug
 endmap
 
 map boxstation
-	minplayers 25
+	#minplayers 25
 	votable
 endmap
 
 map blueshift
-	minplayers 75
-	votable
 endmap
 
 map pubbystation
 	votable
 endmap
 
+map voidraptor
+	votable
+endmap
+
+map ouroboros
+	votable
+endmap
+
 map graveyard
+	votable
 endmap
 
 map leadpoisoningstation
 	votable
-	minplayers 40
+	minplayers 8
 endmap
 
 map oshan
