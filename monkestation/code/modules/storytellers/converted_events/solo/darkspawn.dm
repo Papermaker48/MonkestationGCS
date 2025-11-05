@@ -24,7 +24,7 @@
 		JOB_BLUESHIELD,
 		JOB_BRIDGE_ASSISTANT,
 	)
-	required_enemies = 5
+	required_enemies = 3
 	enemy_roles = list(
 		JOB_AI,
 		JOB_CAPTAIN,
@@ -37,8 +37,8 @@
 		JOB_BRIG_PHYSICIAN,
 	)
 	base_antags = 2
-	maximum_antags = 4
-	min_players = 35
+	maximum_antags = 2
+	min_players = 12
 	roundstart = TRUE
 	earliest_start = 0 SECONDS
 	denominator = 25 //slightly more people for additional darkspawns

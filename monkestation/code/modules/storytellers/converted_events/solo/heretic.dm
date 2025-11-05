@@ -38,8 +38,8 @@
 		JOB_CHAPLAIN,
 	)
 	required_enemies = 5
-	weight = 5
-	min_players = 30
+	weight = 2
+	min_players = 16
 
 /datum/round_event_control/antagonist/heretic/get_weight()
 	. = ..()

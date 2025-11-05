@@ -33,11 +33,12 @@
 		JOB_BRIG_PHYSICIAN,
 		JOB_WARDEN,
 		JOB_CHAPLAIN,
+		JOB_HEAD_OF_PERSONNEL,
 	)
-	required_enemies = 5
-	base_antags = 2
-	maximum_antags = 3
-	min_players = 35
+	required_enemies = 2
+	base_antags = 1
+	maximum_antags = 2
+	min_players = 10
 	roundstart = TRUE
 	earliest_start = 0 SECONDS
 	weight = 4

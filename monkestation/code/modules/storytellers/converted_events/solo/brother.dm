@@ -40,6 +40,8 @@
 		JOB_WARDEN,
 		JOB_SECURITY_OFFICER,
 		JOB_BRIG_PHYSICIAN,
+		JOB_SECURITY_ASSISTANT,
+		JOB_HEAD_OF_PERSONNEL,
 	)
 	extra_spawned_events = list(
 		/datum/round_event_control/antagonist/traitor/roundstart = 9, //Traitors are always fun
