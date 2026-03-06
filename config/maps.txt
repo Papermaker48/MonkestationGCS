@@ -22,7 +22,7 @@ endmap
 
 map deltastation
 	#minplayers 50
-	votable
+	#votable
 endmap
 
 map kilostation
@@ -38,13 +38,13 @@ endmap
 
 map theseus
 	#minplayers 5
-	votable
+	#votable
 	#feedbacklink https://www.youtube.com/watch?v=XG8b7WhANNA
 endmap
 
 map tramstation
 	#minplayers 35
-	votable
+	#votable
 endmap
 
 map runtimestation
