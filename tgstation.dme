@@ -8938,7 +8938,6 @@
 #include "monkestation\code\modules\storytellers\storytellers\_storyteller.dm"
 #include "monkestation\code\modules\storytellers\storytellers\brute.dm"
 #include "monkestation\code\modules\storytellers\storytellers\clown.dm"
-#include "monkestation\code\modules\storytellers\storytellers\ghost.dm"
 #include "monkestation\code\modules\storytellers\storytellers\green.dm"
 #include "monkestation\code\modules\storytellers\storytellers\guide.dm"
 #include "monkestation\code\modules\storytellers\storytellers\hermit.dm"
