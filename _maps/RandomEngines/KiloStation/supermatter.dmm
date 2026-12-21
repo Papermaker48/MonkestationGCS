@@ -344,9 +344,6 @@
 	},
 /turf/open/floor/engine,
 /area/station/engineering/supermatter/room)
-"mE" = (
-/turf/closed/wall/r_wall/rust,
-/area/station/engineering/supermatter/room)
 "mR" = (
 /obj/machinery/atmospherics/pipe/heat_exchanging/simple{
 	dir = 10
@@ -465,9 +462,6 @@
 /obj/machinery/power/terminal{
 	dir = 4
 	},
-/obj/effect/turf_decal/stripes/line{
-	dir = 4
-	},
 /turf/open/floor/engine,
 /area/station/engineering/supermatter/room)
 "rj" = (
@@ -511,9 +505,6 @@
 /obj/effect/turf_decal/stripes/corner,
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2,
 /obj/structure/sign/directions/ptl/directional/east,
-/obj/effect/turf_decal/stripes/corner{
-	dir = 4
-	},
 /turf/open/floor/engine,
 /area/station/engineering/supermatter/room)
 "tr" = (
@@ -1160,13 +1151,13 @@
 /turf/open/floor/plating/airless,
 /area/space/nearstation)
 "LD" = (
+/obj/effect/turf_decal/stripes/line{
+	dir = 5
+	},
 /obj/machinery/power/terminal{
 	dir = 4
 	},
 /obj/structure/cable,
-/obj/effect/turf_decal/stripes/line{
-	dir = 4
-	},
 /turf/open/floor/engine,
 /area/station/engineering/supermatter/room)
 "LM" = (
@@ -1679,12 +1670,12 @@ Yh
 on
 "}
 (4,1,1) = {"
-mE
+zp
 EU
 YJ
 Zt
 Uv
-mE
+zp
 zP
 zp
 qq
@@ -1707,11 +1698,11 @@ jl
 xm
 Zv
 lE
-mE
+zp
 zP
 zp
 oN
-mE
+zp
 zp
 oN
 zp
@@ -1765,7 +1756,7 @@ vD
 vD
 vD
 zp
-mE
+zp
 QA
 CQ
 lV
@@ -1788,7 +1779,7 @@ Iy
 iW
 Ci
 HV
-mE
+zp
 zp
 lf
 aK
@@ -1858,12 +1849,12 @@ GL
 nw
 Xe
 oe
-mE
+zp
 aK
 aK
 "}
 (12,1,1) = {"
-mE
+zp
 UA
 xp
 yr
@@ -1996,7 +1987,7 @@ fH
 sF
 xq
 vL
-mE
+zp
 aK
 aK
 "}
@@ -2041,7 +2032,7 @@ lg
 vD
 vD
 zp
-mE
+zp
 aK
 aK
 aK
@@ -2059,7 +2050,7 @@ fx
 Ee
 zp
 zp
-mE
+zp
 ug
 zP
 zP

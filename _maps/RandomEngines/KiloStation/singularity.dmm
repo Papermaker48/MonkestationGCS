@@ -1,155 +1,129 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
 "az" = (
 /obj/machinery/power/smes/engineering,
-/obj/structure/cable,
-/obj/machinery/camera/emp_proof/directional/east{
-	c_tag = "Power Storage"
+/obj/effect/turf_decal/stripes/line{
+	dir = 8
 	},
-/turf/open/floor/circuit/red,
-/area/station/engineering/engine_smes)
+/obj/structure/cable,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
 "aL" = (
 /obj/structure/cable,
-/obj/effect/turf_decal/tile/yellow{
+/obj/effect/turf_decal/siding/yellow{
 	dir = 1
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 1
+	},
+/obj/effect/turf_decal/tile/red{
+	dir = 4
 	},
 /obj/effect/turf_decal/tile/red{
 	dir = 1
 	},
-/obj/effect/turf_decal/stripes/line{
-	dir = 1
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/iron,
-/area/station/engineering/supermatter/room)
-"bc" = (
-/obj/machinery/field/generator,
-/obj/effect/turf_decal/bot,
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
-"bk" = (
-/obj/effect/turf_decal/loading_area,
-/obj/effect/decal/cleanable/dirt,
-/obj/structure/cable,
-/turf/open/floor/plating,
 /area/station/engineering/supermatter/room)
 "bm" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 8
-	},
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
-"bu" = (
-/obj/machinery/camera/emp_proof/directional/west{
-	c_tag = "Singularity Lower"
-	},
-/obj/structure/lattice,
-/turf/open/space/basic,
-/area/space/nearstation)
-"bZ" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 8
-	},
-/obj/machinery/power/rad_collector,
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/engine,
+/obj/effect/turf_decal/siding/yellow,
+/obj/effect/turf_decal/tile/yellow/half/contrasted,
+/obj/effect/turf_decal/tile/red,
+/turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
-"cs" = (
-/obj/effect/mapping_helpers/burnt_floor,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
-"cR" = (
-/obj/structure/cable,
-/obj/effect/mapping_helpers/airlock/access/all/engineering/general,
-/obj/machinery/door/firedoor,
-/obj/machinery/door/airlock/engineering/glass{
-	name = "Power Storage"
+"bT" = (
+/obj/structure/window/reinforced/spawner/directional/west,
+/obj/structure/chair/sofa/corp/left{
+	dir = 4
 	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/iron/dark,
-/area/station/engineering/engine_smes)
-"dr" = (
-/obj/structure/cable/layer1,
-/obj/structure/lattice/catwalk,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
-"ds" = (
-/obj/effect/turf_decal/stripes/corner{
-	dir = 1
-	},
-/obj/effect/turf_decal/box,
-/obj/machinery/shower/directional/east{
-	name = "emergency shower"
-	},
-/obj/machinery/button/door/directional/west{
-	id = "Secure Storage";
-	name = "Secure Storage Toggle";
-	req_access = list("engine_equip")
-	},
-/turf/open/floor/iron/dark,
-/area/station/engineering/supermatter/room)
-"dB" = (
-/obj/machinery/particle_accelerator/control_box,
-/obj/structure/cable,
-/obj/item/paper/crumpled{
-	pixel_x = -8;
-	pixel_y = -3;
-	name = "poorly scrawled note";
-	default_raw_text = "We never got a big enough containment field. For all our sakes do NOT grow the singularity past stage 3!"
-	},
-/turf/open/floor/engine,
-/area/station/engineering/supermatter/room)
-"et" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
 	dir = 8
 	},
 /turf/open/floor/iron,
-/area/station/engineering/engine_smes)
-"eZ" = (
-/obj/machinery/status_display/ai,
-/turf/closed/wall/r_wall,
-/area/station/engineering/engine_smes)
-"fD" = (
+/area/station/engineering/supermatter/room)
+"bZ" = (
+/obj/machinery/power/energy_accumulator/grounding_rod,
+/obj/effect/turf_decal/stripes/line,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/delivery,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"cR" = (
 /obj/structure/cable,
+/obj/effect/turf_decal/siding/yellow{
+	dir = 1
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/tile/red{
+	dir = 1
+	},
+/obj/structure/bed/dogbed{
+	name = "Poppy's Bed"
+	},
+/mob/living/basic/pet/poppy,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"df" = (
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/decal/cleanable/dirt,
-/obj/structure/sign/warning/engine_safety/directional/west,
-/turf/open/floor/engine,
+/obj/effect/turf_decal/bot,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"ds" = (
+/obj/effect/turf_decal/siding/yellow{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/yellow{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/red{
+	dir = 8
+	},
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"el" = (
+/obj/effect/turf_decal/siding/yellow{
+	dir = 4
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 4
+	},
+/obj/effect/turf_decal/tile/red,
+/obj/machinery/light/cold/no_nightlight/directional/east,
+/turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "fE" = (
 /obj/machinery/power/smes/engineering,
 /obj/structure/sign/warning/electric_shock/directional/east,
-/obj/structure/cable,
-/turf/open/floor/circuit/red,
-/area/station/engineering/engine_smes)
-"fH" = (
-/obj/structure/cable,
-/obj/effect/turf_decal/tile/yellow,
-/obj/effect/turf_decal/tile/red,
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+/obj/effect/turf_decal/stripes/line{
 	dir = 8
 	},
+/obj/structure/cable,
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
-"fU" = (
-/obj/machinery/camera/emp_proof/directional/east{
-	c_tag = "Singularity Mid"
-	},
-/obj/structure/lattice/catwalk,
-/obj/structure/cable,
+"fH" = (
+/turf/open/floor/glass/plasma,
+/area/station/engineering/supermatter/room)
+"fK" = (
+/obj/machinery/field/generator,
 /turf/open/floor/plating/airless,
 /area/space/nearstation)
-"gV" = (
+"fM" = (
 /obj/structure/cable,
-/obj/effect/turf_decal/stripes/line{
-	dir = 4
-	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/power/rad_collector,
-/turf/open/floor/engine,
+/obj/machinery/door/airlock/engineering/glass{
+	name = "Space Engine Room"
+	},
+/obj/effect/mapping_helpers/airlock/access/all/engineering/general,
+/turf/open/floor/iron/dark,
 /area/station/engineering/supermatter/room)
 "hb" = (
 /obj/structure/cable,
@@ -166,20 +140,26 @@
 /obj/effect/turf_decal/tile/red{
 	dir = 1
 	},
-/obj/effect/turf_decal/stripes/corner{
-	dir = 8
-	},
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "hf" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 8
+/obj/structure/particle_accelerator/fuel_chamber,
+/turf/open/floor/plating,
+/area/station/engineering/supermatter/room)
+"hk" = (
+/obj/structure/cable,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"hI" = (
+/obj/effect/turf_decal/siding/yellow{
+	dir = 4
 	},
-/obj/effect/decal/cleanable/dirt,
 /obj/effect/turf_decal/tile/yellow/half/contrasted{
 	dir = 4
 	},
+/obj/effect/decal/cleanable/dirt,
 /obj/effect/turf_decal/tile/red,
+/obj/machinery/light/blacklight/directional/east,
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "ic" = (
@@ -193,121 +173,50 @@
 /turf/open/floor/iron/dark,
 /area/station/engineering/supermatter/room)
 "iv" = (
-/obj/effect/mapping_helpers/airlock/access/all/engineering/general,
-/obj/machinery/door/firedoor,
-/obj/machinery/door/airlock/engineering/glass{
-	name = "Power Storage"
-	},
-/turf/open/floor/iron/dark,
-/area/station/engineering/engine_smes)
-"iG" = (
-/obj/structure/table,
-/obj/item/geiger_counter{
-	pixel_y = 12;
-	pixel_x = -4
-	},
-/obj/item/geiger_counter{
-	pixel_y = 12;
-	pixel_x = 5
-	},
-/obj/item/tank/internals/emergency_oxygen/engi{
-	pixel_x = -5;
-	pixel_y = 2
-	},
-/obj/item/tank/internals/emergency_oxygen/engi{
-	pixel_y = 2
-	},
-/obj/item/tank/internals/emergency_oxygen/engi{
-	pixel_y = 2;
-	pixel_x = 5
-	},
-/turf/open/floor/iron/dark,
+/obj/effect/decal/cleanable/dirt,
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4,
+/turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "iI" = (
-/obj/machinery/door/poddoor/shutters/preopen{
-	dir = 4;
-	id = "engineaccess";
-	name = "Engine Access Shutters"
-	},
-/obj/machinery/door/firedoor,
-/obj/effect/turf_decal/caution/stand_clear,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/structure/cable/layer1,
-/turf/open/floor/iron/dark,
-/area/station/engineering/engine_smes)
+/turf/open/floor/plating,
+/area/station/engineering/supermatter/room)
 "jl" = (
 /obj/effect/turf_decal/bot,
 /obj/machinery/portable_atmospherics/canister/plasma,
 /obj/effect/decal/cleanable/cobweb/cobweb2,
 /turf/open/floor/iron/dark,
 /area/station/engineering/supermatter/room)
-"jt" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/turf_decal/tile/yellow{
+"ju" = (
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 8
 	},
-/turf/open/floor/iron,
-/area/station/engineering/engine_smes)
-"ju" = (
-/turf/open/floor/iron,
-/area/station/engineering/engine_smes)
-"jw" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/structure/cable,
-/obj/effect/turf_decal/tile/yellow/half/contrasted{
-	dir = 4
-	},
-/obj/effect/turf_decal/tile/red,
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
-"kp" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/airalarm/directional/west,
-/obj/effect/turf_decal/tile/yellow/half/contrasted{
-	dir = 8
-	},
-/obj/effect/turf_decal/tile/red{
-	color = "#DE3A3A";
+"jw" = (
+/obj/structure/window/reinforced/spawner/directional/south,
+/obj/structure/chair/sofa/corp{
 	dir = 1
 	},
-/obj/structure/table,
-/obj/item/inducer,
-/obj/item/crowbar,
+/obj/effect/turf_decal/tile/yellow/half/contrasted,
 /turf/open/floor/iron,
-/area/station/engineering/engine_smes)
+/area/station/engineering/supermatter/room)
 "kG" = (
+/obj/effect/turf_decal/siding/yellow{
+	dir = 8
+	},
 /obj/effect/turf_decal/tile/yellow/half/contrasted{
 	dir = 8
 	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/turf_decal/stripes/line{
+/obj/effect/turf_decal/tile/red{
 	dir = 8
 	},
-/obj/effect/turf_decal/tile/red{
-	dir = 1
-	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "lg" = (
 /obj/structure/lattice,
 /turf/open/space/basic,
-/area/space/nearstation)
-"lh" = (
-/obj/effect/turf_decal/bot_white,
-/obj/structure/cable,
-/obj/machinery/power/energy_accumulator/tesla_coil,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
-"lx" = (
-/obj/machinery/power/emitter{
-	dir = 8
-	},
-/obj/effect/turf_decal/delivery,
-/obj/structure/cable,
-/turf/open/floor/plating/airless,
 /area/space/nearstation)
 "lE" = (
 /obj/structure/closet/crate,
@@ -325,56 +234,30 @@
 /obj/item/stack/cable_coil,
 /turf/open/floor/iron/dark,
 /area/station/engineering/supermatter/room)
-"lI" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/machinery/power/energy_accumulator/grounding_rod,
-/obj/effect/turf_decal/bot,
-/turf/open/floor/plating/airless,
+"lG" = (
+/obj/structure/lattice/catwalk,
+/obj/structure/cable,
+/obj/structure/cable/layer1,
+/turf/open/space/basic,
 /area/space/nearstation)
 "lL" = (
-/turf/closed/wall/r_wall,
-/area/station/engineering/engine_smes)
-"mk" = (
-/obj/effect/turf_decal/bot_white,
-/obj/structure/cable,
-/obj/machinery/power/energy_accumulator/tesla_coil,
+/obj/effect/turf_decal/stripes/line{
+	dir = 5
+	},
+/turf/open/floor/plating,
+/area/station/engineering/supermatter/room)
+"mA" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/decal/cleanable/dirt,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"ne" = (
+/obj/structure/cable,
+/obj/machinery/power/emitter{
+	dir = 4
+	},
 /turf/open/floor/plating/airless,
 /area/space/nearstation)
-"mA" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
-	dir = 1
-	},
-/turf/open/floor/iron,
-/area/station/engineering/supermatter/room)
-"mQ" = (
-/obj/structure/cable,
-/obj/effect/turf_decal/siding/yellow/corner{
-	dir = 4
-	},
-/obj/effect/turf_decal/siding/yellow/corner{
-	dir = 1
-	},
-/turf/open/floor/iron,
-/area/station/engineering/engine_smes)
-"mT" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 8
-	},
-/obj/machinery/light_switch/directional/east{
-	pixel_y = 4
-	},
-/obj/effect/turf_decal/tile/yellow/half/contrasted{
-	dir = 4
-	},
-/obj/effect/turf_decal/tile/red,
-/obj/structure/bed/dogbed{
-	name = "Poppy's Bed"
-	},
-/mob/living/basic/pet/poppy,
-/turf/open/floor/iron,
-/area/station/engineering/supermatter/room)
 "nA" = (
 /obj/effect/turf_decal/stripes/line,
 /obj/effect/turf_decal/stripes/line{
@@ -383,37 +266,14 @@
 /obj/machinery/atmospherics/pipe/smart/simple/orange/visible{
 	dir = 4
 	},
-/obj/structure/extinguisher_cabinet/directional/north,
 /turf/open/floor/engine,
 /area/station/engineering/supermatter/room)
-"nH" = (
-/obj/structure/sign/warning/secure_area,
-/turf/closed/wall/r_wall,
-/area/station/engineering/supermatter/room)
-"ob" = (
-/obj/structure/cable/layer1,
-/obj/structure/cable,
-/obj/structure/lattice/catwalk,
-/obj/structure/marker_beacon/burgundy,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
-"ot" = (
-/obj/structure/cable,
-/obj/structure/lattice/catwalk,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
-"oz" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 4
-	},
-/obj/effect/decal/cleanable/dirt,
+"nN" = (
+/obj/structure/window/reinforced/spawner/directional/south,
+/obj/structure/table,
+/obj/item/flashlight/lamp,
+/obj/effect/turf_decal/tile/yellow/half/contrasted,
 /turf/open/floor/iron,
-/area/station/engineering/supermatter/room)
-"oF" = (
-/obj/structure/cable,
-/obj/structure/cable/layer1,
-/obj/effect/mapping_helpers/burnt_floor,
-/turf/open/floor/plating,
 /area/station/engineering/supermatter/room)
 "oK" = (
 /turf/open/floor/iron,
@@ -421,57 +281,55 @@
 "oV" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/structure/cable/multilayer/connected,
-/turf/open/floor/catwalk_floor/iron_dark,
-/area/station/engineering/engine_smes)
+/obj/effect/turf_decal/stripes/line,
+/obj/effect/turf_decal/tile/yellow/half/contrasted,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
 "pa" = (
 /turf/closed/wall/r_wall/rust,
 /area/station/engineering/supermatter/room)
 "pd" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/door/airlock/engineering/glass{
-	name = "Space Engine Room";
-	id_tag = "singuloaccess"
+/obj/machinery/power/energy_accumulator/tesla_coil,
+/obj/effect/turf_decal/siding/yellow{
+	dir = 1
 	},
-/obj/effect/mapping_helpers/airlock/access/all/engineering/general,
-/obj/machinery/door/firedoor,
-/turf/open/floor/iron/dark,
-/area/station/engineering/supermatter/room)
-"pf" = (
-/obj/structure/cable,
-/obj/effect/turf_decal/tile/yellow/half/contrasted,
-/obj/effect/turf_decal/tile/red,
-/obj/effect/turf_decal/stripes/line{
-	dir = 6
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 1
 	},
 /obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/delivery,
+/obj/effect/turf_decal/tile/red{
+	dir = 1
+	},
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "pp" = (
-/obj/structure/sign/warning/xeno_mining/directional/west,
-/obj/effect/turf_decal/bot,
-/obj/machinery/computer/station_alert{
-	dir = 4
+/obj/item/tank/internals/emergency_oxygen/engi{
+	pixel_x = -5
 	},
-/obj/machinery/light/blacklight/directional/west,
-/turf/open/floor/iron,
-/area/station/engineering/supermatter/room)
-"pB" = (
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/engine,
+/obj/item/tank/internals/emergency_oxygen/engi{
+	pixel_x = 5
+	},
+/obj/item/geiger_counter,
+/obj/item/geiger_counter,
+/obj/structure/table,
+/obj/structure/sign/warning/xeno_mining/directional/west,
+/turf/open/floor/iron/dark,
 /area/station/engineering/supermatter/room)
 "pU" = (
 /obj/structure/cable,
-/obj/effect/turf_decal/siding/yellow/corner{
+/obj/effect/turf_decal/siding/yellow{
 	dir = 1
 	},
-/obj/effect/turf_decal/siding/yellow/corner{
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 1
+	},
+/obj/effect/turf_decal/tile/red{
+	dir = 1
+	},
+/obj/effect/turf_decal/tile/red{
 	dir = 4
 	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/turf_decal/stripes/line,
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "ql" = (
@@ -481,18 +339,12 @@
 /turf/open/floor/iron/dark,
 /area/station/engineering/supermatter/room)
 "qq" = (
-/obj/structure/sign/warning/radiation,
-/turf/closed/wall/r_wall,
-/area/station/engineering/engine_smes)
-"qG" = (
-/obj/structure/cable,
-/obj/machinery/power/rad_collector,
+/obj/structure/particle_accelerator/particle_emitter/right,
 /obj/effect/turf_decal/stripes/line{
-	dir = 4
+	dir = 6
 	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/camera/emp_proof/directional/west,
-/turf/open/floor/engine,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating,
 /area/station/engineering/supermatter/room)
 "qR" = (
 /obj/structure/cable,
@@ -505,10 +357,9 @@
 /obj/effect/turf_decal/tile/red{
 	dir = 1
 	},
-/obj/machinery/power/apc/auto_name/directional/north,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/turf_decal/stripes/line,
+/obj/machinery/camera/emp_proof/directional/north{
+	c_tag = "Singularity Engine #1"
+	},
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "qS" = (
@@ -516,21 +367,19 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/cable,
 /obj/effect/decal/cleanable/dirt,
-/obj/machinery/camera/emp_proof/directional/south{
-	c_tag = "Engine Room Lower"
-	},
-/obj/effect/turf_decal/tile/yellow/half/contrasted,
-/obj/effect/turf_decal/tile/red,
 /turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"rj" = (
+/obj/structure/cable,
+/obj/structure/cable/layer1,
+/turf/open/floor/plating,
 /area/station/engineering/supermatter/room)
 "rz" = (
 /obj/effect/spawner/structure/window/reinforced/plasma,
 /turf/open/floor/plating,
 /area/station/engineering/supermatter/room)
-"rJ" = (
-/obj/machinery/holopad,
-/obj/effect/turf_decal/bot,
-/turf/open/floor/iron,
+"rK" = (
+/turf/closed/wall/rust,
 /area/station/engineering/supermatter/room)
 "rU" = (
 /obj/structure/cable,
@@ -546,143 +395,137 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/structure/cable,
 /obj/effect/decal/cleanable/dirt,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"sU" = (
+/obj/structure/cable,
+/obj/machinery/power/energy_accumulator/grounding_rod,
+/obj/effect/turf_decal/stripes/line,
+/obj/effect/turf_decal/siding/yellow{
+	dir = 8
+	},
 /obj/effect/turf_decal/tile/yellow/half/contrasted{
 	dir = 8
 	},
+/obj/effect/turf_decal/delivery,
 /obj/effect/turf_decal/tile/red{
-	color = "#DE3A3A";
-	dir = 1
+	dir = 8
 	},
-/obj/structure/table,
-/obj/item/storage/toolbox/electrical{
-	pixel_y = 12
-	},
-/obj/item/clothing/gloves/color/yellow,
-/obj/item/clothing/gloves/color/yellow{
-	pixel_y = -9
-	},
+/obj/machinery/light/directional/west,
 /turf/open/floor/iron,
-/area/station/engineering/engine_smes)
-"tq" = (
+/area/station/engineering/supermatter/room)
+"sV" = (
 /obj/structure/particle_accelerator/particle_emitter/left,
-/turf/open/floor/engine,
+/obj/effect/turf_decal/stripes/line{
+	dir = 10
+	},
+/turf/open/floor/plating,
 /area/station/engineering/supermatter/room)
 "tP" = (
-/obj/structure/cable/layer1,
-/obj/structure/lattice/catwalk,
 /obj/structure/cable,
+/obj/structure/cable/layer1,
+/obj/effect/turf_decal/bot_white/left,
 /turf/open/floor/plating/airless,
 /area/space/nearstation)
 "tS" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 8
+/obj/structure/cable,
+/obj/effect/turf_decal/siding/yellow,
+/obj/effect/turf_decal/tile/yellow/half/contrasted,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/tile/red{
+	dir = 4
 	},
-/obj/effect/mapping_helpers/burnt_floor,
-/obj/machinery/the_singularitygen,
-/turf/open/floor/engine,
+/obj/machinery/power/smes/engineering/emp_proof,
+/turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "tX" = (
-/turf/closed/wall/r_wall/rust,
-/area/station/engineering/engine_smes)
+/turf/closed/wall/r_wall,
+/area/space/nearstation)
+"ua" = (
+/obj/structure/window/reinforced/spawner/directional/west,
+/obj/structure/chair/sofa/corp{
+	dir = 4
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
 "ug" = (
 /obj/structure/grille,
 /turf/open/space/basic,
 /area/space/nearstation)
-"uL" = (
+"uk" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/turf_decal/tile/yellow/anticorner/contrasted{
-	dir = 8
-	},
-/obj/effect/turf_decal/tile/red,
-/obj/effect/turf_decal/tile/red{
-	color = "#DE3A3A";
-	dir = 1
-	},
-/obj/structure/table,
-/obj/item/stack/cable_coil{
-	pixel_y = 6
-	},
-/obj/item/stack/cable_coil{
-	pixel_y = 3
-	},
-/obj/item/stack/cable_coil,
-/obj/structure/sign/warning/no_smoking/directional/west,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/iron,
-/area/station/engineering/engine_smes)
+/area/station/engineering/supermatter/room)
+"uL" = (
+/obj/structure/cable,
+/obj/effect/turf_decal/stripes/line,
+/obj/effect/turf_decal/tile/yellow/half/contrasted,
+/obj/effect/turf_decal/tile/red,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
 "uP" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
 	dir = 8
 	},
 /turf/open/floor/iron,
-/area/station/engineering/engine_smes)
-"vA" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 8
-	},
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "vJ" = (
-/obj/effect/turf_decal/stripes/corner{
-	dir = 1
+/obj/effect/turf_decal/siding/yellow{
+	dir = 4
 	},
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
-"vL" = (
-/obj/machinery/power/smes/engineering,
+"vR" = (
 /obj/structure/cable,
-/turf/open/floor/circuit/red,
-/area/station/engineering/engine_smes)
-"vO" = (
-/obj/effect/turf_decal/bot_white,
-/obj/structure/cable,
-/obj/structure/cable/layer1,
-/obj/effect/decal/cleanable/dirt,
-/obj/structure/lattice/catwalk,
+/obj/machinery/field/generator,
 /turf/open/floor/plating/airless,
 /area/space/nearstation)
 "vU" = (
 /obj/structure/cable,
+/obj/effect/turf_decal/stripes/corner,
+/obj/effect/turf_decal/siding/yellow{
+	dir = 1
+	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/light/blacklight/directional/south,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"vY" = (
+/obj/structure/cable,
+/obj/effect/turf_decal/stripes/line,
+/obj/effect/decal/cleanable/dirt,
 /obj/effect/turf_decal/tile/yellow/half/contrasted,
 /obj/effect/turf_decal/tile/red,
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
-"vY" = (
-/obj/machinery/door/poddoor/shutters/radiation/preopen{
-	id = "engineradshutter"
-	},
-/obj/effect/turf_decal/delivery,
-/turf/open/floor/plating/airless,
-/area/station/engineering/supermatter/room)
-"wf" = (
-/obj/effect/turf_decal/tile/yellow,
+"wq" = (
+/obj/structure/cable,
 /obj/effect/turf_decal/stripes/line{
-	dir = 8
+	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt,
-/obj/effect/turf_decal/tile/red,
+/obj/effect/turf_decal/delivery,
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
-"wA" = (
-/obj/structure/sign/warning/electric_shock,
-/turf/closed/wall/r_wall,
-/area/station/engineering/engine_smes)
 "wR" = (
 /obj/structure/sign/poster/contraband/missing_gloves/directional/east,
 /obj/machinery/power/smes/engineering,
+/obj/effect/turf_decal/stripes/line{
+	dir = 8
+	},
+/obj/structure/window/reinforced/spawner/directional/south,
 /obj/structure/cable,
-/turf/open/floor/circuit/red,
-/area/station/engineering/engine_smes)
-"xl" = (
-/obj/machinery/field/generator,
-/obj/effect/turf_decal/bot,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
 "xm" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/turf_decal/stripes/end{
@@ -694,31 +537,26 @@
 "xn" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/turf_decal/tile/yellow{
-	dir = 4
-	},
-/obj/effect/turf_decal/stripes/line{
+/obj/effect/turf_decal/siding/yellow{
 	dir = 1
 	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 1
+	},
+/obj/effect/turf_decal/tile/red{
+	dir = 4
+	},
+/obj/effect/turf_decal/tile/red{
+	dir = 1
+	},
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
-"xu" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+"xy" = (
 /obj/structure/cable,
-/obj/effect/decal/cleanable/dirt,
-/obj/effect/turf_decal/tile/yellow/half/contrasted,
-/obj/effect/turf_decal/tile/red,
-/turf/open/floor/iron,
-/area/station/engineering/supermatter/room)
-"xD" = (
-/obj/structure/particle_accelerator/end_cap,
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/engine,
-/area/station/engineering/supermatter/room)
-"xY" = (
-/obj/effect/decal/cleanable/dirt,
+/obj/machinery/power/emitter{
+	dir = 8
+	},
+/obj/structure/cable/layer1,
 /turf/open/floor/plating/airless,
 /area/space/nearstation)
 "xZ" = (
@@ -732,28 +570,8 @@
 	},
 /turf/open/floor/iron/dark,
 /area/station/engineering/supermatter/room)
-"yK" = (
-/obj/effect/turf_decal/caution/stand_clear{
-	dir = 4
-	},
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
-"zh" = (
-/obj/machinery/power/energy_accumulator/grounding_rod,
-/obj/effect/turf_decal/bot,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
 "zs" = (
 /turf/closed/wall/r_wall,
-/area/station/engineering/supermatter/room)
-"zy" = (
-/obj/structure/cable,
-/obj/effect/turf_decal/tile/yellow/half/contrasted,
-/obj/effect/turf_decal/tile/red,
-/obj/effect/turf_decal/stripes/corner,
-/obj/machinery/light/blacklight/directional/south,
-/turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "zB" = (
 /obj/effect/turf_decal/bot,
@@ -761,411 +579,152 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/iron/dark,
 /area/station/engineering/supermatter/room)
-"zJ" = (
-/obj/effect/turf_decal/bot_white,
-/obj/structure/cable,
-/obj/structure/cable/layer1,
-/obj/structure/lattice/catwalk,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
 "zP" = (
 /turf/template_noop,
 /area/template_noop)
 "An" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/structure/cable,
+/obj/machinery/light/blacklight/directional/north,
+/obj/effect/turf_decal/siding/yellow{
+	dir = 9
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 1
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 1
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/red{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/red{
+	dir = 4
+	},
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "At" = (
-/obj/structure/lattice/catwalk,
 /obj/structure/cable,
+/obj/effect/turf_decal/bot_white/right,
 /turf/open/floor/plating/airless,
 /area/space/nearstation)
 "Az" = (
-/obj/effect/turf_decal/loading_area,
-/obj/structure/cable,
-/turf/open/floor/plating,
-/area/station/engineering/supermatter/room)
-"AX" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/light_switch/directional/west{
-	pixel_y = 4
-	},
-/obj/effect/turf_decal/tile/yellow/half/contrasted{
+/obj/effect/turf_decal/stripes/line{
 	dir = 8
 	},
-/obj/effect/turf_decal/tile/red{
-	color = "#DE3A3A";
-	dir = 1
-	},
-/obj/machinery/firealarm/directional/west{
-	pixel_y = -6
-	},
-/turf/open/floor/iron,
-/area/station/engineering/engine_smes)
+/turf/open/floor/plating,
+/area/station/engineering/supermatter/room)
 "Bt" = (
-/obj/structure/cable/layer1,
-/turf/open/floor/catwalk_floor/iron_dark,
-/area/station/engineering/supermatter/room)
-"Bx" = (
-/obj/structure/girder,
-/obj/effect/decal/remains/human{
-	pixel_x = -19
-	},
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
-"BK" = (
-/obj/structure/sign/directions/ptl/directional/east{
-	pixel_y = 6
-	},
-/obj/effect/turf_decal/stripes/corner{
-	dir = 4
-	},
-/obj/machinery/button/door/directional/east{
-	id = "engineaccess";
-	name = "Engine Access Lockdown";
-	req_access = list("engineering");
-	pixel_y = -6
-	},
-/obj/structure/cable,
-/obj/machinery/light/small/red/directional/east,
-/turf/open/floor/iron,
-/area/station/engineering/engine_smes)
-"BO" = (
-/obj/effect/spawner/structure/window/reinforced/plasma,
-/obj/structure/cable,
-/turf/open/floor/plating,
-/area/station/engineering/engine_smes)
-"BP" = (
-/obj/structure/cable,
-/obj/effect/turf_decal/siding/yellow{
-	dir = 1
-	},
-/obj/effect/turf_decal/tile/yellow/half/contrasted{
-	dir = 1
-	},
-/obj/effect/turf_decal/tile/red{
-	dir = 1
-	},
-/obj/machinery/firealarm/directional/north,
-/obj/machinery/camera/emp_proof/directional/north{
-	c_tag = "Engine Room Upper"
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/turf_decal/stripes/line,
-/turf/open/floor/iron,
-/area/station/engineering/supermatter/room)
-"BX" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/structure/table,
-/obj/item/phone{
-	pixel_y = 9;
-	pixel_x = 10
-	},
-/obj/item/clipboard{
-	pixel_x = -4
-	},
-/obj/item/pen{
-	pixel_x = -4
-	},
-/obj/item/storage/fancy/cigarettes/cigpack_robustgold{
-	pixel_x = 8;
-	pixel_y = -2
-	},
-/turf/open/floor/iron/dark,
-/area/station/engineering/supermatter/room)
-"Cp" = (
-/obj/structure/particle_accelerator/particle_emitter/center,
-/turf/open/floor/engine,
-/area/station/engineering/supermatter/room)
-"CD" = (
-/turf/open/floor/catwalk_floor/iron_dark,
-/area/station/engineering/supermatter/room)
-"Dk" = (
-/obj/effect/turf_decal/stripes/corner{
-	dir = 8
-	},
-/obj/effect/turf_decal/box,
-/obj/machinery/shower/directional/east{
-	name = "emergency shower"
-	},
-/obj/structure/window/reinforced/spawner/directional/south,
-/turf/open/floor/iron/dark,
-/area/station/engineering/supermatter/room)
-"DC" = (
-/obj/effect/turf_decal/bot_white,
-/obj/structure/cable,
-/obj/machinery/power/energy_accumulator/tesla_coil,
-/obj/effect/mapping_helpers/burnt_floor,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
-"DE" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/firealarm/directional/north,
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/engine,
-/area/station/engineering/supermatter/room)
-"DI" = (
-/obj/structure/cable,
-/obj/effect/turf_decal/tile/yellow/anticorner/contrasted,
-/obj/effect/turf_decal/tile/red,
-/turf/open/floor/iron,
-/area/station/engineering/supermatter/room)
-"DX" = (
-/obj/structure/sign/warning/vacuum/external,
-/turf/closed/wall/r_wall/rust,
-/area/station/engineering/supermatter/room)
-"Eg" = (
-/obj/structure/cable,
-/obj/effect/turf_decal/siding/yellow{
-	dir = 1
-	},
-/obj/effect/turf_decal/tile/yellow/half/contrasted{
-	dir = 1
-	},
-/obj/effect/turf_decal/tile/red{
-	dir = 1
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/turf_decal/stripes/corner{
-	dir = 8
-	},
-/turf/open/floor/iron,
-/area/station/engineering/supermatter/room)
-"EB" = (
-/obj/machinery/computer/station_alert{
-	dir = 8
-	},
-/obj/effect/turf_decal/bot,
-/obj/effect/turf_decal/stripes/line{
-	dir = 1
-	},
-/obj/structure/extinguisher_cabinet/directional/east,
-/obj/machinery/status_display/evac/directional/north,
-/turf/open/floor/iron/dark,
-/area/station/engineering/engine_smes)
-"EM" = (
-/obj/structure/cable,
-/obj/effect/turf_decal/siding/yellow{
-	dir = 1
-	},
-/obj/effect/turf_decal/tile/yellow/half/contrasted{
-	dir = 1
-	},
-/obj/effect/decal/cleanable/dirt,
-/obj/effect/turf_decal/tile/red{
-	dir = 1
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/turf/open/floor/iron,
-/area/station/engineering/engine_smes)
-"EU" = (
-/obj/effect/turf_decal/bot,
-/obj/machinery/shieldgen,
-/obj/machinery/light/small/directional/north,
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/iron/dark,
-/area/station/engineering/supermatter/room)
-"EZ" = (
-/obj/structure/cable,
-/obj/structure/cable/layer1,
-/obj/machinery/light/small/red/directional/north,
-/obj/effect/mapping_helpers/broken_floor,
-/turf/open/floor/plating,
-/area/station/engineering/supermatter/room)
-"Fm" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/turf_decal/delivery,
-/obj/machinery/power/port_gen/pacman,
-/turf/open/floor/engine,
-/area/station/engineering/supermatter/room)
-"Fr" = (
-/obj/structure/sign/warning/electric_shock,
-/turf/closed/wall/r_wall,
-/area/station/engineering/supermatter/room)
-"FL" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/effect/turf_decal/stripes/line{
-	dir = 4
-	},
-/obj/structure/cable,
-/turf/open/floor/iron,
-/area/station/engineering/supermatter/room)
-"Gz" = (
-/obj/effect/turf_decal/tile/yellow/half/contrasted{
-	dir = 8
-	},
-/obj/effect/turf_decal/stripes/line{
-	dir = 8
-	},
-/obj/effect/turf_decal/tile/red{
-	dir = 1
-	},
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/iron,
-/area/station/engineering/supermatter/room)
-"HJ" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/turf_decal/stripes/line{
-	dir = 1
-	},
-/obj/structure/sign/poster/contraband/power/directional/east,
-/turf/open/floor/iron,
-/area/station/engineering/supermatter/room)
-"Io" = (
-/obj/structure/cable,
-/obj/effect/turf_decal/stripes/line{
-	dir = 4
-	},
-/turf/open/floor/iron,
-/area/station/engineering/supermatter/room)
-"IJ" = (
-/obj/structure/lattice/catwalk,
-/turf/open/space/basic,
-/area/space/nearstation)
-"IM" = (
-/obj/structure/cable,
-/obj/effect/turf_decal/stripes/line{
-	dir = 4
-	},
-/turf/open/floor/iron,
-/area/station/engineering/engine_smes)
-"Jf" = (
-/obj/machinery/door/poddoor/shutters/radiation/preopen{
-	id = "engineradshutter"
-	},
-/obj/effect/turf_decal/caution/stand_clear,
-/turf/open/floor/plating/airless,
-/area/station/engineering/supermatter/room)
-"Ju" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/machinery/light/built/directional/west,
-/obj/item/stack/cable_coil/five{
-	pixel_x = -3
-	},
-/obj/effect/turf_decal/stripes/corner{
-	dir = 1
-	},
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
-"Km" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/structure/sign/poster/contraband/the_big_gas_giant_truth/directional/south,
-/turf/open/floor/catwalk_floor/iron_dark,
-/area/station/engineering/engine_smes)
-"KB" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/turf_decal/tile/yellow/half/contrasted{
-	dir = 8
-	},
-/obj/effect/turf_decal/tile/red{
-	color = "#DE3A3A";
-	dir = 1
-	},
-/obj/structure/table,
-/obj/machinery/cell_charger{
-	pixel_y = 2
-	},
-/obj/item/stock_parts/power_store/cell/high{
-	pixel_y = 8
-	},
-/turf/open/floor/iron,
-/area/station/engineering/engine_smes)
-"KS" = (
-/obj/structure/lattice/catwalk,
-/obj/machinery/light/directional/south,
-/obj/structure/cable,
-/obj/machinery/power/smes/engineering/emp_proof,
-/turf/open/floor/plating,
-/area/station/engineering/supermatter/room)
-"KZ" = (
 /obj/machinery/power/terminal{
 	dir = 4
 	},
 /obj/structure/cable,
+/obj/effect/turf_decal/siding/yellow{
+	dir = 10
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/tile/red{
+	dir = 8
+	},
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"BK" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/structure/sign/directions/ptl/directional/east,
+/obj/machinery/light/blacklight/directional/east,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"BO" = (
 /obj/effect/turf_decal/stripes/line{
 	dir = 4
 	},
+/turf/open/floor/plating,
+/area/station/engineering/supermatter/room)
+"BP" = (
+/obj/structure/cable,
+/obj/machinery/power/apc/auto_name/directional/north,
+/obj/effect/turf_decal/siding/yellow{
+	dir = 1
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 1
+	},
+/obj/effect/turf_decal/tile/red{
+	dir = 1
+	},
 /turf/open/floor/iron,
-/area/station/engineering/engine_smes)
-"Lc" = (
-/obj/effect/turf_decal/stripes/line{
+/area/station/engineering/supermatter/room)
+"Cp" = (
+/obj/structure/cable,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"CD" = (
+/obj/structure/cable,
+/obj/structure/window/reinforced/spawner/directional/north,
+/obj/effect/turf_decal/siding/yellow{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/red{
+	dir = 8
+	},
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"Dk" = (
+/obj/effect/turf_decal/siding/yellow{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/yellow{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/red{
+	dir = 8
+	},
+/obj/machinery/light/blacklight/directional/west,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"DE" = (
+/obj/machinery/power/energy_accumulator/tesla_coil,
+/obj/effect/turf_decal/siding/yellow{
+	dir = 9
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 1
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
 	dir = 8
 	},
 /obj/effect/decal/cleanable/dirt,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
-"Lk" = (
-/obj/structure/table,
-/obj/item/radio/intercom{
-	pixel_y = 2
-	},
-/obj/machinery/button/door{
-	pixel_y = -4;
-	pixel_x = -5;
-	id_tag = "singuloaccess";
-	specialfunctions = 4;
-	normaldoorcontrol = 1;
-	name = "Exterior Access Lock"
-	},
-/obj/machinery/button/door{
-	pixel_y = -4;
-	pixel_x = 4;
-	id = "engineradshutter";
-	icon_state = "button-warning";
-	name = "Radiation Shutters Toggle"
-	},
-/turf/open/floor/iron/dark,
-/area/station/engineering/supermatter/room)
-"LH" = (
-/obj/effect/mapping_helpers/burnt_floor,
-/obj/machinery/power/energy_accumulator/grounding_rod,
-/obj/effect/turf_decal/bot,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
-"LK" = (
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/light/blacklight/directional/west,
-/obj/structure/cable,
-/turf/open/floor/catwalk_floor/iron_dark,
-/area/station/engineering/engine_smes)
-"Mr" = (
-/obj/effect/turf_decal/caution/stand_clear{
-	dir = 4
-	},
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
-"MH" = (
-/obj/structure/particle_accelerator/fuel_chamber,
-/turf/open/floor/engine,
-/area/station/engineering/supermatter/room)
-"MQ" = (
-/obj/effect/spawner/structure/window/reinforced/plasma,
-/turf/open/floor/plating,
-/area/station/engineering/engine_smes)
-"NA" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/effect/decal/cleanable/dirt,
 /obj/effect/turf_decal/delivery,
+/obj/effect/turf_decal/tile/red{
+	dir = 1
+	},
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
-"NE" = (
+"DI" = (
+/obj/structure/cable,
+/obj/effect/turf_decal/stripes/line,
+/obj/effect/turf_decal/siding/yellow{
+	dir = 1
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted,
+/obj/effect/turf_decal/tile/red,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"EB" = (
 /obj/effect/turf_decal/bot,
 /obj/effect/turf_decal/stripes/line,
 /obj/effect/turf_decal/stripes/line{
@@ -1174,11 +733,179 @@
 /obj/structure/table,
 /obj/item/storage/toolbox/electrical,
 /obj/item/clothing/mask/gas,
-/obj/item/radio/intercom/directional/east,
-/turf/open/floor/iron/dark,
-/area/station/engineering/engine_smes)
-"NF" = (
+/obj/effect/turf_decal/stripes/line{
+	dir = 8
+	},
+/obj/structure/extinguisher_cabinet/directional/east,
 /obj/structure/cable,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"EC" = (
+/obj/structure/cable/layer1,
+/turf/open/floor/plating/airless,
+/area/space/nearstation)
+"EU" = (
+/obj/effect/turf_decal/bot,
+/obj/machinery/shieldgen,
+/obj/machinery/light/small/directional/north,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/iron/dark,
+/area/station/engineering/supermatter/room)
+"Gg" = (
+/obj/structure/cable/layer1,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"Gz" = (
+/obj/effect/turf_decal/siding/yellow{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/tile/red{
+	dir = 8
+	},
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"Io" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 4
+	},
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"IJ" = (
+/obj/structure/lattice/catwalk,
+/turf/open/space/basic,
+/area/space/nearstation)
+"Jf" = (
+/obj/structure/cable,
+/obj/effect/turf_decal/stripes/line,
+/obj/effect/turf_decal/tile/yellow/half/contrasted,
+/obj/effect/turf_decal/tile/red,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"Ju" = (
+/obj/structure/cable,
+/obj/structure/cable/layer1,
+/obj/machinery/light/directional/south,
+/turf/open/floor/plating,
+/area/station/engineering/supermatter/room)
+"Kp" = (
+/obj/structure/cable,
+/obj/structure/cable/layer1,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/bot,
+/obj/effect/turf_decal/tile/yellow/half/contrasted,
+/obj/effect/turf_decal/tile/red{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/red,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"KB" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/structure/cable,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"KZ" = (
+/obj/structure/window/reinforced/spawner/directional/south,
+/obj/machinery/power/terminal{
+	dir = 4
+	},
+/obj/structure/cable,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"Ld" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"Lg" = (
+/obj/structure/cable,
+/obj/machinery/power/energy_accumulator/tesla_coil,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/delivery,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"Lk" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/effect/decal/cleanable/dirt,
+/obj/machinery/holopad,
+/obj/effect/turf_decal/bot,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"LH" = (
+/obj/structure/lattice/catwalk,
+/obj/structure/cable/layer1,
+/obj/structure/cable,
+/turf/open/space/basic,
+/area/space/nearstation)
+"LK" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/structure/cable,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"ME" = (
+/obj/effect/turf_decal/siding/yellow{
+	dir = 4
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/tile/red,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"MH" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"MK" = (
+/obj/structure/cable/multilayer/connected,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"NA" = (
+/obj/structure/cable,
+/obj/machinery/the_singularitygen/tesla,
+/obj/effect/turf_decal/stripes/line{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/yellow{
+	dir = 1
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/delivery,
+/obj/effect/turf_decal/tile/red{
+	dir = 1
+	},
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"NE" = (
+/obj/machinery/computer/station_alert{
+	dir = 8
+	},
+/obj/effect/turf_decal/bot,
+/obj/effect/turf_decal/stripes/line{
+	dir = 1
+	},
+/obj/structure/cable,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"NF" = (
+/obj/machinery/light/blacklight/directional/north,
+/obj/structure/cable,
+/obj/machinery/airalarm/directional/north,
 /obj/effect/turf_decal/siding/yellow{
 	dir = 1
 	},
@@ -1188,72 +915,46 @@
 /obj/effect/turf_decal/tile/red{
 	dir = 1
 	},
-/obj/effect/turf_decal/stripes/line{
-	dir = 4
-	},
-/obj/machinery/power/apc/auto_name/directional/north,
-/obj/machinery/light/blacklight/directional/north,
 /turf/open/floor/iron,
-/area/station/engineering/engine_smes)
+/area/station/engineering/supermatter/room)
 "NK" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "Ok" = (
-/obj/structure/particle_accelerator/particle_emitter/right,
-/turf/open/floor/engine,
-/area/station/engineering/supermatter/room)
-"OA" = (
-/obj/effect/turf_decal/loading_area{
-	dir = 4
-	},
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
-"Py" = (
-/obj/structure/lattice/catwalk,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
-"PG" = (
-/obj/machinery/door/firedoor,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/orange/visible,
-/obj/effect/mapping_helpers/airlock/access/all/engineering/general,
-/obj/structure/cable,
-/obj/machinery/door/airlock/engineering/glass{
-	name = "Power Storage"
-	},
-/turf/open/floor/iron/dark,
-/area/station/engineering/engine_smes)
-"PI" = (
-/obj/structure/cable,
-/obj/machinery/power/terminal,
-/obj/structure/lattice/catwalk,
-/turf/open/floor/plating,
-/area/station/engineering/supermatter/room)
-"QM" = (
-/obj/structure/cable,
-/obj/effect/turf_decal/stripes/line{
-	dir = 6
-	},
-/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
-	dir = 1
-	},
-/obj/item/radio/intercom/directional/west,
-/obj/effect/mapping_helpers/burnt_floor,
-/obj/machinery/power/rad_collector,
-/turf/open/floor/engine,
-/area/station/engineering/supermatter/room)
-"QZ" = (
-/obj/structure/cable,
-/obj/structure/cable/layer1,
-/turf/open/floor/catwalk_floor/iron_dark,
-/area/station/engineering/supermatter/room)
-"RC" = (
+/obj/machinery/particle_accelerator/control_box,
 /obj/effect/turf_decal/stripes/line{
 	dir = 8
 	},
-/obj/machinery/power/rad_collector,
-/turf/open/floor/engine,
+/obj/structure/cable,
+/turf/open/floor/plating,
+/area/station/engineering/supermatter/room)
+"OA" = (
+/obj/structure/cable,
+/obj/structure/cable/layer1,
+/turf/open/floor/plating/airless,
+/area/space/nearstation)
+"Ph" = (
+/obj/structure/cable,
+/obj/structure/lattice/catwalk,
+/turf/open/space/basic,
+/area/space/nearstation)
+"Pj" = (
+/obj/structure/cable/multilayer/connected,
+/turf/open/floor/plating/airless,
+/area/space/nearstation)
+"Pv" = (
+/obj/structure/lattice/catwalk,
+/obj/structure/cable,
+/turf/open/space/basic,
+/area/space/nearstation)
+"RC" = (
+/obj/structure/window/reinforced/spawner/directional/north,
+/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
+	dir = 4
+	},
+/turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "St" = (
 /obj/machinery/power/terminal{
@@ -1261,11 +962,8 @@
 	},
 /obj/structure/cable,
 /obj/effect/decal/cleanable/dirt,
-/obj/effect/turf_decal/stripes/line{
-	dir = 4
-	},
 /turf/open/floor/iron,
-/area/station/engineering/engine_smes)
+/area/station/engineering/supermatter/room)
 "Su" = (
 /obj/effect/turf_decal/bot,
 /obj/machinery/power/emitter,
@@ -1278,27 +976,58 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
-"TC" = (
-/obj/effect/turf_decal/loading_area{
-	dir = 8
-	},
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
-"TX" = (
-/obj/machinery/power/emitter{
-	dir = 4
-	},
-/obj/effect/turf_decal/delivery,
+"SJ" = (
+/obj/structure/particle_accelerator/particle_emitter/center,
+/obj/effect/turf_decal/stripes/line,
+/turf/open/floor/plating,
+/area/station/engineering/supermatter/room)
+"Tm" = (
 /obj/structure/cable,
 /turf/open/floor/plating/airless,
 /area/space/nearstation)
+"TQ" = (
+/obj/structure/window/reinforced/spawner/directional/west,
+/obj/structure/chair/sofa/corp{
+	dir = 4
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 8
+	},
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"TZ" = (
+/obj/structure/cable,
+/obj/effect/turf_decal/bot_white/left,
+/turf/open/floor/plating/airless,
+/area/space/nearstation)
 "Uc" = (
-/obj/machinery/status_display/evac,
-/turf/closed/wall/r_wall,
+/obj/effect/turf_decal/siding/yellow{
+	dir = 6
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 4
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted,
+/obj/effect/turf_decal/tile/red{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/red{
+	dir = 4
+	},
+/turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "Ud" = (
-/obj/structure/cable/multilayer/connected,
-/turf/open/floor/catwalk_floor/iron_dark,
+/obj/structure/cable,
+/obj/effect/turf_decal/siding/yellow{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/red{
+	dir = 8
+	},
+/turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "Uk" = (
 /obj/effect/decal/cleanable/dirt,
@@ -1312,45 +1041,31 @@
 /turf/open/floor/iron/dark,
 /area/station/engineering/supermatter/room)
 "Uw" = (
-/obj/structure/cable/layer1,
-/obj/structure/cable,
-/obj/structure/lattice/catwalk,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
-"UI" = (
-/obj/effect/mapping_helpers/burnt_floor,
-/turf/open/floor/engine,
-/area/station/engineering/supermatter/room)
-"UM" = (
-/obj/structure/lattice/catwalk,
-/obj/structure/marker_beacon/burgundy,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
-"UW" = (
-/obj/effect/turf_decal/caution/stand_clear{
-	dir = 1
+/obj/effect/turf_decal/siding/yellow{
+	dir = 6
 	},
-/obj/effect/mapping_helpers/burnt_floor,
-/obj/structure/cable,
-/turf/open/floor/plating,
-/area/station/engineering/supermatter/room)
-"Ve" = (
-/obj/effect/turf_decal/stripes/line{
-	dir = 8
-	},
-/obj/machinery/light/blacklight/directional/east,
+/obj/effect/turf_decal/tile/yellow/half/contrasted,
 /obj/effect/turf_decal/tile/yellow/half/contrasted{
 	dir = 4
 	},
 /obj/effect/turf_decal/tile/red,
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
-"Vk" = (
+"UM" = (
+/obj/structure/cable,
+/obj/machinery/power/emitter{
+	dir = 8
+	},
 /turf/open/floor/plating/airless,
 /area/space/nearstation)
-"Vq" = (
-/obj/structure/cable/multilayer/connected,
-/obj/structure/lattice/catwalk,
+"Ve" = (
+/obj/structure/particle_accelerator/end_cap,
+/obj/effect/turf_decal/stripes/line{
+	dir = 1
+	},
+/turf/open/floor/plating,
+/area/station/engineering/supermatter/room)
+"Vk" = (
 /turf/open/floor/plating/airless,
 /area/space/nearstation)
 "Vv" = (
@@ -1358,9 +1073,10 @@
 /turf/closed/wall/r_wall/rust,
 /area/station/engineering/supermatter/room)
 "Vw" = (
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/iron,
-/area/station/engineering/engine_smes)
+/area/station/engineering/supermatter/room)
 "VE" = (
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/engineering/glass{
@@ -1370,14 +1086,33 @@
 	dir = 1
 	},
 /obj/effect/mapping_helpers/airlock/access/all/engineering/general,
+/obj/structure/cable,
 /turf/open/floor/iron/dark,
 /area/station/engineering/supermatter/room)
-"VT" = (
-/obj/effect/mapping_helpers/burnt_floor,
-/obj/structure/cable/layer1,
+"VS" = (
 /obj/structure/cable,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
+/obj/effect/turf_decal/stripes/line{
+	dir = 4
+	},
+/obj/effect/turf_decal/stripes/line,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/turf_decal/delivery,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"Wd" = (
+/obj/structure/window/reinforced/spawner/directional/west,
+/obj/structure/window/reinforced/spawner/directional/south,
+/obj/structure/chair/sofa/corp/corner{
+	dir = 1
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
 "Wl" = (
 /obj/effect/turf_decal/delivery,
 /obj/machinery/door/poddoor{
@@ -1388,13 +1123,13 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /turf/open/floor/iron/dark,
 /area/station/engineering/supermatter/room)
-"Ws" = (
-/obj/structure/particle_accelerator/power_box,
-/turf/open/floor/engine,
-/area/station/engineering/supermatter/room)
 "Wu" = (
-/obj/structure/sign/warning/radiation,
-/turf/closed/wall/r_wall,
+/obj/structure/window/reinforced/spawner/directional/south,
+/obj/structure/chair/sofa/corp/right{
+	dir = 1
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted,
+/turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "WC" = (
 /obj/structure/cable,
@@ -1407,42 +1142,61 @@
 /obj/effect/turf_decal/tile/red{
 	dir = 1
 	},
-/obj/effect/turf_decal/stripes/corner{
-	dir = 1
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
-/obj/effect/turf_decal/stripes/corner,
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "WT" = (
-/obj/machinery/light/directional/east,
-/obj/machinery/atmospherics/components/unary/vent_scrubber/on/layer2{
-	dir = 1
+/obj/structure/cable,
+/obj/machinery/power/energy_accumulator/tesla_coil,
+/obj/effect/turf_decal/siding/yellow{
+	dir = 8
 	},
-/turf/open/floor/engine,
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 8
+	},
+/obj/effect/turf_decal/delivery,
+/obj/effect/turf_decal/tile/red{
+	dir = 8
+	},
+/turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "WZ" = (
 /turf/open/space/basic,
 /area/space/nearstation)
-"Xo" = (
+"Xb" = (
 /obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/obj/effect/decal/cleanable/dirt,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/structure/fake_stairs/directional/north,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
+"Xo" = (
+/obj/effect/turf_decal/siding/yellow{
+	dir = 10
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted,
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 8
+	},
+/obj/effect/turf_decal/tile/red{
+	dir = 8
+	},
+/obj/machinery/camera/emp_proof/directional/west{
+	c_tag = "Singularity Engine #2"
+	},
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "XK" = (
-/obj/structure/cable,
-/obj/effect/turf_decal/stripes/line{
-	dir = 10
-	},
-/obj/effect/turf_decal/tile/yellow/anticorner/contrasted,
-/obj/effect/turf_decal/tile/red,
-/turf/open/floor/iron,
+/obj/structure/particle_accelerator/power_box,
+/turf/open/floor/plating,
 /area/station/engineering/supermatter/room)
 "XQ" = (
-/turf/open/floor/engine,
+/obj/effect/turf_decal/stripes/line{
+	dir = 9
+	},
+/turf/open/floor/plating,
 /area/station/engineering/supermatter/room)
 "Yz" = (
 /obj/structure/cable,
@@ -1456,11 +1210,6 @@
 /obj/effect/turf_decal/tile/red{
 	dir = 1
 	},
-/obj/effect/turf_decal/stripes/corner{
-	dir = 4
-	},
-/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2,
 /turf/open/floor/iron,
 /area/station/engineering/supermatter/room)
 "YC" = (
@@ -1472,15 +1221,18 @@
 /turf/open/floor/iron/dark,
 /area/station/engineering/supermatter/room)
 "YD" = (
-/obj/structure/cable,
-/obj/machinery/camera/emp_proof/directional/west{
-	c_tag = "Singularity Upper"
+/obj/effect/turf_decal/siding/yellow{
+	dir = 5
 	},
-/obj/structure/cable/layer1,
-/obj/structure/lattice/catwalk,
-/obj/structure/marker_beacon/burgundy,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 1
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 4
+	},
+/obj/effect/turf_decal/tile/red,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
 "YF" = (
 /obj/machinery/door/firedoor,
 /obj/machinery/door/airlock/engineering/glass{
@@ -1491,15 +1243,8 @@
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/effect/mapping_helpers/airlock/access/all/engineering/general,
+/obj/structure/cable,
 /turf/open/floor/iron/dark,
-/area/station/engineering/supermatter/room)
-"YG" = (
-/obj/effect/turf_decal/delivery,
-/obj/effect/turf_decal/stripes/line{
-	dir = 8
-	},
-/obj/structure/tank_dispenser,
-/turf/open/floor/engine,
 /area/station/engineering/supermatter/room)
 "YJ" = (
 /obj/effect/turf_decal/delivery,
@@ -1518,11 +1263,15 @@
 /turf/open/floor/plating,
 /area/station/engineering/supermatter/room)
 "Zf" = (
-/obj/structure/cable,
-/obj/structure/cable/layer1,
-/obj/structure/lattice/catwalk,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
+/obj/effect/turf_decal/siding/yellow{
+	dir = 4
+	},
+/obj/effect/turf_decal/tile/yellow/half/contrasted{
+	dir = 4
+	},
+/obj/effect/turf_decal/tile/red,
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
 "Zt" = (
 /obj/effect/turf_decal/delivery,
 /obj/machinery/power/emitter,
@@ -1536,33 +1285,17 @@
 /obj/effect/mapping_helpers/burnt_floor,
 /turf/open/floor/plating,
 /area/station/engineering/supermatter/room)
-"ZF" = (
-/obj/machinery/the_singularitygen/tesla{
-	pixel_y = 6
-	},
-/obj/item/reagent_containers/cup/glass/drinkingglass/filled{
-	list_reagents = list(/datum/reagent/consumable/ethanol/screwdrivercocktail = 30);
-	name = "Screwdriver";
-	desc = "A simple, yet superb mixture of Vodka and orange juice. Just the thing for the tired engineer.";
-	icon = 'icons/obj/drinks/mixed_drinks.dmi';
-	icon_state = "screwdriverglass";
-	pixel_y = -6
-	},
-/obj/effect/mapping_helpers/broken_floor,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
 "ZI" = (
-/obj/effect/turf_decal/stripes/line{
+/obj/effect/decal/cleanable/dirt,
+/obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 8
 	},
-/obj/effect/mapping_helpers/burnt_floor,
-/turf/open/floor/plating/airless,
-/area/space/nearstation)
+/turf/open/floor/iron,
+/area/station/engineering/supermatter/room)
 "ZN" = (
-/obj/effect/turf_decal/caution/stand_clear{
-	dir = 8
-	},
-/turf/open/floor/plating/airless,
+/obj/structure/lattice/catwalk,
+/obj/structure/cable/layer1,
+/turf/open/space/basic,
 /area/space/nearstation)
 "ZU" = (
 /obj/structure/cable,
@@ -1570,11 +1303,8 @@
 	dir = 4
 	},
 /obj/effect/decal/cleanable/dirt,
-/obj/effect/turf_decal/stripes/line{
-	dir = 4
-	},
 /turf/open/floor/iron,
-/area/station/engineering/engine_smes)
+/area/station/engineering/supermatter/room)
 
 (1,1,1) = {"
 zP
@@ -1587,17 +1317,17 @@ zP
 zP
 zP
 zP
-zs
-pa
-zs
-zs
-zs
-zs
-pa
-zs
-zs
-Bx
-zs
+zP
+zP
+zP
+zP
+zP
+zP
+zP
+zP
+zP
+zP
+zP
 "}
 (2,1,1) = {"
 zP
@@ -1610,17 +1340,17 @@ zP
 zP
 zP
 zP
-pa
-Fm
-fD
-gV
-qG
-QM
-PI
-KS
-nH
 zs
-pa
+zs
+zs
+zs
+zs
+zs
+zs
+zs
+zP
+zP
+zP
 "}
 (3,1,1) = {"
 zs
@@ -1633,40 +1363,40 @@ zP
 zP
 zP
 zP
-pa
+zs
 DE
 WT
-CD
+sU
 CD
 Ud
 Bt
-QZ
-rU
-oF
-Vv
+zs
+zP
+zP
+zP
 "}
 (4,1,1) = {"
-pa
+zs
 EU
 YJ
 Zt
 Uv
 pa
 zP
-pa
 zs
 zs
-Fr
+zs
+zs
 pd
-zs
+Lg
 bZ
 RC
-bZ
+oK
 tS
-YG
-DX
-EZ
 zs
+zs
+zs
+zP
 "}
 (5,1,1) = {"
 zs
@@ -1679,17 +1409,17 @@ zP
 zs
 An
 Xo
-HJ
+zs
 NA
+wq
+VS
+MK
+Gg
+Kp
+rU
+rj
 zs
-rz
-rz
-rz
-rz
-rz
-zs
-YU
-zs
+zP
 "}
 (6,1,1) = {"
 zs
@@ -1701,18 +1431,18 @@ zs
 nA
 pp
 qS
-zs
-zs
-zs
-zs
-bm
+df
+fM
+uk
+SD
+NK
 ZI
-Lc
+Uk
 bm
-bm
+zs
 Ju
-VT
-Wu
+zs
+zP
 "}
 (7,1,1) = {"
 zs
@@ -1721,66 +1451,66 @@ Gz
 kG
 ds
 Dk
-vA
 vJ
-xu
+vJ
+qS
 Uc
-Uw
+zs
 YD
+el
 Zf
-Zf
+ME
+hI
 Uw
-Uw
-Uw
-Uw
-Uw
-ob
-bu
+zs
+rj
+zs
+zP
 "}
 (8,1,1) = {"
 rz
 Yz
-SD
-SD
-NK
-NK
-SD
-SD
+Uk
+Ld
+bT
+ua
+TQ
+Wd
 vU
-pa
-Zf
-lg
-TX
-Vk
-xY
-dr
-Vk
-Vk
-TX
-lg
-WZ
+zs
+zs
+zs
+zs
+zs
+zs
+zs
+zs
+zs
+YU
+zs
+zP
 "}
 (9,1,1) = {"
 VE
 aL
 Uk
-Uk
-rJ
+Ld
 oK
+fH
 fH
 jw
 DI
-zs
-Zf
-lg
-OA
-zh
-lh
-zJ
-mk
+rz
+WZ
+WZ
+IJ
+Pv
+Pv
+Pv
+LH
 LH
 OA
-lg
+Pv
 WZ
 "}
 (10,1,1) = {"
@@ -1788,249 +1518,249 @@ YF
 xn
 mA
 Lk
-BX
-iG
-zy
+Uk
+fH
+fH
 Wu
-zs
-zs
-Zf
-lg
-bc
-lg
-ZN
-Vq
-ZN
-lg
-xl
-lg
+DI
+rz
 WZ
+ZN
+ZN
+lG
+ZN
+ZN
+ZN
+IJ
+Vk
+Ph
+Pv
 "}
 (11,1,1) = {"
 rz
 WC
-oz
-FL
+Uk
+Ld
 Io
-Io
-pf
+oK
+oK
+nN
+DI
 rz
-vY
-Py
-Zf
-lg
-lg
 WZ
-WZ
-IJ
-WZ
-WZ
-lg
-lg
-lg
+ZN
+Pv
+ne
+Vk
+At
+OA
+TZ
+Vk
+ne
+Ph
 "}
 (12,1,1) = {"
 pa
 BP
-XQ
-dB
-pB
-tq
-bk
-rz
+Uk
+NK
+SD
+Xb
+Xb
+Xb
 Jf
-Py
-Zf
-lg
+rz
 WZ
-WZ
-lg
+ZN
+Tm
+fK
 IJ
-lg
-WZ
-WZ
-lg
-WZ
+Vk
+Pj
+Vk
+IJ
+fK
+Tm
 "}
 (13,1,1) = {"
 zs
 qR
-xD
+Uk
 MH
-Ws
+ju
 Cp
-UW
-rz
+Uk
+Uk
 vY
-Py
-Zf
+rz
+WZ
+ZN
+Tm
 IJ
+Vk
+lg
 IJ
+lg
+Vk
 IJ
-IJ
-ZF
-IJ
-IJ
-IJ
-IJ
-IJ
+Tm
 "}
 (14,1,1) = {"
 ic
 pU
-UI
-pB
+Uk
+MH
 XQ
 Ok
 Az
+sV
+vY
 rz
-Jf
-Py
-Zf
-lg
 WZ
+ZN
+Tm
 WZ
 lg
 IJ
 lg
-WZ
-WZ
+IJ
 lg
 WZ
+Tm
 "}
 (15,1,1) = {"
 rz
-Eg
-wf
-mT
+WC
+Uk
+MH
 Ve
 hf
 XK
-rz
+SJ
 vY
-Py
-Zf
-lg
-lg
+rz
 WZ
+ZN
+Tm
 WZ
 IJ
+lg
+Vk
+lg
+IJ
 WZ
-WZ
-lg
-lg
-lg
+Tm
 "}
 (16,1,1) = {"
-wA
+rz
 cR
 iv
-tX
+NK
 lL
-eZ
+BO
 BO
 qq
-lL
-lL
-Zf
+vY
+rz
+WZ
+ZN
+Tm
+WZ
 lg
-xl
+IJ
 lg
-Mr
-Vq
-yK
-lg
-xl
+IJ
 lg
 WZ
+Tm
 "}
 (17,1,1) = {"
-MQ
-EM
-jt
-AX
-kp
+rz
+Yz
+Uk
+MH
+KB
 KB
 LK
 sn
 uL
-lL
-Zf
-lg
-TC
-lI
-DC
-vO
-lh
-LH
-TC
-lg
+rz
 WZ
+ZN
+Tm
+IJ
+Vk
+lg
+IJ
+lg
+Vk
+IJ
+Tm
 "}
 (18,1,1) = {"
-PG
-mQ
-Vw
+ic
+pU
+Uk
 uP
+hk
 ju
-ju
-et
+Uk
 Vw
-Km
-lL
-Zf
-lg
-lx
-cs
-Vk
-dr
-xY
-Vk
-lx
-lg
+uL
+rz
 WZ
+ZN
+OA
+vR
+IJ
+Vk
+Pj
+Vk
+IJ
+vR
+Tm
 "}
 (19,1,1) = {"
-lL
+zs
 NF
-IM
+oK
 St
 St
 ZU
 KZ
 BK
 oV
-lL
-Uw
-ob
-Uw
+rz
+WZ
+WZ
+LH
+xy
+EC
 tP
-tP
-tP
-fU
+OA
 At
-ot
+Vk
 UM
-lg
+Tm
 "}
 (20,1,1) = {"
-lL
+zs
 EB
 NE
-vL
+az
 fE
 az
 wR
-lL
+zs
 iI
+rK
+zs
 tX
-lL
-lL
 tX
 ug
 ug
 ug
-wA
+zP
 zP
 zP
 zP
