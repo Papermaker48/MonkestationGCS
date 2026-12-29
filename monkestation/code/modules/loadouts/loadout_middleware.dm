@@ -67,14 +67,14 @@
 	if(!parent_client)
 		return FALSE
 	if(!is_admin(parent_client))
-		if(!isnull(item.ckeywhitelist) && !(preferences.parent_ckey in item.ckeywhitelist))
-			return FALSE
+		//if(!isnull(item.ckeywhitelist) && !(preferences.parent_ckey in item.ckeywhitelist))
+		//	return FALSE
 		if(item.admin_only)
 			return FALSE
 		if(item.mentor_only && !is_mentor(parent_client))
 			return FALSE
-		if(item.donator_only && !parent_client.persistent_client.patreon?.is_donator() && !parent_client.persistent_client.twitch?.is_donator())
-			return FALSE
+		//if(item.donator_only && !parent_client.persistent_client.patreon?.is_donator() && !parent_client.persistent_client.twitch?.is_donator())
+		//	return FALSE
 	if(item.required_season && !check_holidays(item.required_season))
 		return FALSE
 	if(item.requires_purchase && !(item.item_path in preferences.inventory))
@@ -90,13 +90,13 @@
 			return null
 
 	//Here we will perform basic checks to ensure there are no exploits happening
-	if(interacted_item.donator_only && !preferences.parent.persistent_client.patreon?.is_donator() && !preferences.parent.persistent_client.twitch?.is_donator() && !is_admin(preferences.parent))
-		message_admins("LOADOUT SYSTEM: Possible exploit detected, non-donator [preferences.parent_ckey] tried loading [interacted_item.item_path], but this is donator only.")
-		return null
+	//if(interacted_item.donator_only && !preferences.parent.persistent_client.patreon?.is_donator() && !preferences.parent.persistent_client.twitch?.is_donator() && !is_admin(preferences.parent))
+	//	message_admins("LOADOUT SYSTEM: Possible exploit detected, non-donator [preferences.parent_ckey] tried loading [interacted_item.item_path], but this is donator only.")
+	//	return null
 
-	if(interacted_item.ckeywhitelist && (!(preferences.parent_ckey in interacted_item.ckeywhitelist)) && !is_admin(preferences.parent))
-		message_admins("LOADOUT SYSTEM: Possible exploit detected, non-donator [preferences.parent_ckey] tried loading [interacted_item.item_path], but this is ckey locked.")
-		return null
+	//if(interacted_item.ckeywhitelist && (!(preferences.parent_ckey in interacted_item.ckeywhitelist)) && !is_admin(preferences.parent))
+	//	message_admins("LOADOUT SYSTEM: Possible exploit detected, non-donator [preferences.parent_ckey] tried loading [interacted_item.item_path], but this is ckey locked.")
+	//	return null
 
 	if(interacted_item.requires_purchase && !(interacted_item.item_path in preferences.inventory))
 		message_admins("LOADOUT SYSTEM: Possible exploit detected, [preferences.parent_ckey] has tried loading [interacted_item.item_path], but does not own that item.")
