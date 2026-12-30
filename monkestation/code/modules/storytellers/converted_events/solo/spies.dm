@@ -4,7 +4,7 @@
 	maximum_antags = 3
 	denominator = 28
 	base_antags = 2
-	required_enemies = 3
+	required_enemies = 2
 	tags = list(TAG_COMBAT, TAG_CREW_ANTAG, TAG_MUNDANE)
 	antag_datum = /datum/antagonist/spy
 	protected_roles = list(

@@ -39,7 +39,7 @@
 		JOB_CHIEF_MEDICAL_OFFICER,
 		JOB_RESEARCH_DIRECTOR,
 	)
-	required_enemies = 3
+	required_enemies = 2
 	// I give up, just there should be enough heads with 35 players...
 	min_players = 8
 	roundstart = TRUE

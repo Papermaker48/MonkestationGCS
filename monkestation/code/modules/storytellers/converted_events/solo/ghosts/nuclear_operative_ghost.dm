@@ -33,7 +33,7 @@
 		JOB_WARDEN,
 		JOB_HEAD_OF_PERSONNEL,
 	)
-	required_enemies = 3
+	required_enemies = 2
 	min_players = 10
 	earliest_start = 60 MINUTES
 	weight = 3

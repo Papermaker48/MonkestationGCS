@@ -24,7 +24,7 @@
 		JOB_BLUESHIELD,
 		JOB_BRIDGE_ASSISTANT,
 	)
-	required_enemies = 3
+	required_enemies = 2
 	enemy_roles = list(
 		JOB_AI,
 		JOB_CAPTAIN,

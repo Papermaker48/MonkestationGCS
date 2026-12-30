@@ -39,7 +39,7 @@
 		JOB_WARDEN,
 		JOB_HEAD_OF_PERSONNEL,
 	)
-	required_enemies = 3
+	required_enemies = 2
 	min_players = 12
 	roundstart = TRUE
 	earliest_start = 0 SECONDS

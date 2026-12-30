@@ -33,7 +33,7 @@
 		JOB_BRIG_PHYSICIAN,
 		JOB_WARDEN,
 	)
-	required_enemies = 4
+	required_enemies = 2
 	base_antags = 2
 	min_players = 9
 	weight = 10

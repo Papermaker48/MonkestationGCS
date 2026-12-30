@@ -52,7 +52,7 @@
 /datum/round_event_control/antagonist/brother/midround
 	name = "Sleeper Agents (Blood Brothers)"
 	prompted_picking = TRUE
-	required_enemies = 2
+	required_enemies = 1
 	roundstart = FALSE
 	earliest_start = 20 MINUTES
 	extra_spawned_events = null

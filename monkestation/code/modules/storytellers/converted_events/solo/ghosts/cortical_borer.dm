@@ -1,5 +1,5 @@
 /// How many people do we need per borer spawned
-#define POP_PER_BORER 30
+#define POP_PER_BORER 10
 
 /datum/round_event_control/antagonist/from_ghosts/cortical_borer
 	name = "Cortical Borer Infestation"
@@ -13,7 +13,7 @@
 		JOB_CHEMIST,
 		JOB_BRIG_PHYSICIAN,
 	)
-	required_enemies = 2
+	required_enemies = 1
 	weight = 5 // as rare as a natural blob
 	min_players = 10
 	max_occurrences = 1 //should only ever happen once

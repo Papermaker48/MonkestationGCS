@@ -14,6 +14,7 @@
 		JOB_WARDEN,
 		JOB_BRIG_PHYSICIAN,
 		JOB_HEAD_OF_PERSONNEL,
+		JOB_CHIEF_MEDICAL_OFFICER,
 	)
 	shared_occurence_type = SHARED_HIGH_THREAT
 	repeated_mode_adjust = TRUE

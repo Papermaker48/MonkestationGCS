@@ -37,7 +37,7 @@
 		JOB_WARDEN,
 		JOB_HEAD_OF_PERSONNEL,
 	)
-	required_enemies = 3
+	required_enemies = 2
 	// I give up, just there should be enough heads with 35 players...
 	min_players = 10
 	roundstart = TRUE
